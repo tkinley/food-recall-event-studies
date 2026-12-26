@@ -1,0 +1,19 @@
+metric_id,value,unit,source_citation
+shares_outstanding_q3_fy22_10q_feb22_2022,108458394.0,shares,"SJM Q3 FY 2022 Form 10-Q (0000091419-22-000017, filed 2022-03-01), Cover Page (as of February 22, 2022)"
+may20_2022_close_price,125.3099975586,USD_per_share,"data/file_b_sjm_prices_apr08_may31_2022.csv (date=2022-05-20, Day -1)"
+may20_2022_market_cap_usd_millions,13590.921087349678,USD_millions,"108,458,394 shares * $125.31 close on 2022-05-20"
+may20_2022_market_cap_usd_billions,13.590921087349678,USD_billions,"108,458,394 shares * $125.31 close on 2022-05-20"
+b1_car_0_plus1_usd_millions_exact,-402.8919828976113,USD_millions,"outputs/sjm_event_results.csv (b1_food_1f CAR[0,+1]) * May 20 market cap"
+b1_ci95_low_usd_millions_exact,-770.2642294426452,USD_millions,outputs/sjm_event_results.csv (b1_food_1f CI95 low) * May 20 market cap
+b1_ci95_high_usd_millions_exact,-35.51973635257751,USD_millions,outputs/sjm_event_results.csv (b1_food_1f CI95 high) * May 20 market cap
+cdc_may21_initial_illnesses,14.0,persons,"archive.cdc.gov/www_cdc_gov/salmonella/senftenberg-05-22/details.html (May 21, 2022 update)"
+cdc_may21_initial_hospitalizations,2.0,persons,"archive.cdc.gov/www_cdc_gov/salmonella/senftenberg-05-22/details.html (May 21, 2022 update)"
+cdc_may21_initial_states,12.0,states,"archive.cdc.gov/www_cdc_gov/salmonella/senftenberg-05-22/details.html (May 21, 2022 update)"
+cdc_may26_updated_illnesses,16.0,persons,"archive.cdc.gov/www_cdc_gov/salmonella/senftenberg-05-22/details.html (May 26, 2022 update)"
+fda_master_table_downstream_recalls_thru_jun8,19.0,recalls,"fda.gov 2022 Jif master recall table (May 21 to June 8, 2022)"
+fy22_q4_recall_reserve_usd_millions,52.3,USD_millions,"SJM FY 2022 Q4 Form 8-K Ex. 99.1 (0000091419-22-000034, filed 2022-06-07) & FY 2022 Form 10-K"
+fy22_10k_insurance_receivable_usd_millions,49.8,USD_millions,"SJM FY 2022 Form 10-K (0000091419-22-000049, filed 2022-06-16)"
+fy23_guided_adj_eps_impact_usd,0.9,USD_per_share,"SJM FY 2022 Q4 Form 8-K Ex. 99.1 (0000091419-22-000034, filed 2022-06-07)"
+fy23_10k_est_pretax_net_impact_usd_millions,125.0,USD_millions,"SJM FY 2022 Form 10-K (0000091419-22-000049, filed 2022-06-16)"
+q1_fy23_10q_may2022_withholding_avg_price_usd,136.51,USD_per_share,"SJM Q1 FY 2023 Form 10-Q Part II Item 2 (0000091419-22-000096, logged in data_provenance.md)"
+q1_fy23_10q_jun2022_repurchase_avg_price_usd,126.06,USD_per_share,"SJM Q1 FY 2023 Form 10-Q Part II Item 2 (0000091419-22-000096, logged in data_provenance.md)"

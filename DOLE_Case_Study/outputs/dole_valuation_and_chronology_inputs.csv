@@ -1,0 +1,17 @@
+metric_id,value,unit,source_citation
+shares_outstanding_fy2023_20f,94929179.00000000,shares,"Dole plc FY 2023 Form 20-F (0001857475-24-000021, filed 2024-03-28), Cover Page (as of 2023-12-31) & Item 7.A (as of 2024-02-29)"
+feb8_2024_close_price,11.00000000,USD_per_share,"data/file_b_dole_prices_dec27_2023_feb29_2024.csv (date=2024-02-08, Day -1)"
+feb8_2024_market_cap_usd,1044220969.00000000,USD,"94,929,179 shares * $11.00 close on 2024-02-08"
+feb8_2024_market_cap_usd_millions,1044.22096900,USD_millions,"94,929,179 shares * $11.00 / 1e6"
+ci95_low_per_share_usd_exact,-0.33867610,USD_per_share,ci95_low (-0.03078874) * $11.00
+ci95_low_total_usd_exact,-32150244.29289545,USD,"ci95_low (-0.03078874) * $1,044,220,969"
+ci95_low_total_usd_millions_exact,-32.15024429,USD_millions,"ci95_low (-0.03078874) * $1,044.220969M"
+ci95_low_total_usd_millions_from_rounded_3_08pct,-32.16200585,USD_millions,"-0.0308 * $1,044.220969M"
+ci95_high_total_usd_millions_exact,59.64009209,USD_millions,"ci95_high (+0.05711444) * $1,044.220969M"
+car_0_plus1_total_usd_millions_exact,13.74492390,USD_millions,"car (+0.01316285) * $1,044.220969M"
+fresh_vegetables_contract_enterprise_value_usd_millions,293.00000000,USD_millions,"Dole plc Form 6-K (2024-03-28, 0001857475-24-000019) & FY 2023 Form 20-F"
+rizo_lopez_jan11_initial_cases,344.00000000,cases,"Opened FDA recall notice (2024-01-11, Batch 4DW-23318)"
+fda_feb6_outbreak_illnesses,26.00000000,persons,Opened FDA outbreak investigation page (2024-02-06)
+fda_feb6_outbreak_hospitalizations,23.00000000,persons,Opened FDA outbreak investigation page (2024-02-06)
+fda_feb6_outbreak_deaths,2.00000000,persons,Opened FDA outbreak investigation page (2024-02-06)
+fda_master_table_other_downstream_recalls,17.00000000,recalls,"Opened FDA master Rizo-Lopez recall list (17 others plus Dole across Feb 7-14, 2024)"

@@ -1,0 +1,19 @@
+# Downloaded prices and factor returns, and files built from them: get these with
+# the download scripts instead. Only our own records and SEC filing lists are kept.
+*_Case_Study/data/*
+!*_Case_Study/data/data_provenance.md
+!*_Case_Study/data/file_a_edgar*_earnings_filings.csv
+!*_Case_Study/data/protocol_freeze_record.json
+
+# Full result files that also hold closing prices or volumes. The *_public.csv
+# copies leave those columns out.
+*_event_results.csv
+*_event_summary.json
+phase1_file_a_summary.json
+*_top5_residuals_and_volume.csv
+
+*.pdf
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
