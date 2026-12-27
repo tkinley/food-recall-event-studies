@@ -6,7 +6,7 @@ When a food company announces a recall, does its stock fall more than ordinary m
 
 **Short answer:** none of the three shows a detectable loss when compared with the whole U.S. market. Compared with food stocks, the answers split. The choice of comparison can change the conclusion.
 
-![Two-day abnormal returns for the three recalls, with 95% confidence intervals](comparison_chart.png)
+![Compared with the U.S. market, all three stocks stayed within their normal range. Compared with food stocks, Fresh Del Monte did better than expected, Dole stayed within its normal range, and J.M. Smucker did worse.](comparison_chart.svg)
 
 | Recall | Compared with the U.S. market | Compared with food stocks |
 |---|---|---|
