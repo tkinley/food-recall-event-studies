@@ -50,6 +50,6 @@ Pozo and Schroeder (2016), [*Food Policy* 59, 66–77](https://doi.org/10.1016/j
 
 ## AI use
 
-I chose the cases and made the final decisions. AI tools wrote and ran much of the code and helped with design, research, drafting and checking.
+ AI was used for the code and and checking.
 
 Code is under the MIT License. Not investment advice.
